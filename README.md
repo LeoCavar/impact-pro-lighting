@@ -11,8 +11,9 @@ reverse-engineered protocol.
 
 ## Download and run
 
-Grab **`Impact Pro Lighting.exe`** from the `releases` folder (or from a GitHub
-Release if one is published), put it anywhere, and double-click it. It is a
+Download **`Impact Pro Lighting.exe`** from the
+[latest release](https://github.com/LeoCavar/impact-pro-lighting/releases/latest)
+(or from the repository root), put it anywhere, and double-click it. It is a
 self-contained .NET Framework WinForms app — no installer, no dependencies, no
 administrator rights needed.
 
